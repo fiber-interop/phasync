@@ -7,4 +7,4 @@
 
 ## v0.4.4
 
-See the GitHub release notes for this and earlier versions.
+Tagged without release notes; `git log v0.4.4` has the history.
