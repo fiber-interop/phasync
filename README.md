@@ -62,7 +62,7 @@ Probes (`php probes/scope-*.php`, each prints `ok` or the mismatch):
 - phasync allows one reader and one writer per stream; the adapter serialises extra waiters on the same
   stream and direction (all of them wake when the stream is ready), but only among adapter calls.
 - Streams must be non-blocking for `readable`/`writable` to wait.
-- Requires PHP ^8.2 (phasync's floor) and phasync ^2.0 (verified on 2.0.9; adapter 0.2 targets the context API of the early betas).
+- Requires PHP ^8.2 and phasync ^2.0 (tested with 2.1.0, with and without the phasync extension; phasync's own floor is PHP 8.3 for the extension, 8.2 without it).
 
 ## Tests
 
