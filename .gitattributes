@@ -1,0 +1,6 @@
+# Left out of the Composer dist (git archive): development and CI files
+/.github export-ignore
+/.gitignore export-ignore
+/tests export-ignore
+/phpunit.xml.dist export-ignore
+/probes export-ignore
